@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-31 14:04 UTC",
+  "last_update": "2027-01-01 14:42 UTC",
   "window_days": 10,
   "threshold": 15.0,
   "dates": [
@@ -5335,7 +5335,8 @@
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
   ],
   "strength_history": {
     "USD": [
@@ -10671,7 +10672,8 @@
       55.22,
       100.0,
       76.56,
-      79.71
+      88.22,
+      50.26
     ],
     "EUR": [
       52.96,
@@ -16005,6 +16007,7 @@
       8.38,
       20.64,
       4.37,
+      0.0,
       0.0,
       0.0
     ],
@@ -21341,7 +21344,8 @@
       0.0,
       0.0,
       9.2,
-      22.51
+      19.6,
+      15.83
     ],
     "JPY": [
       0.0,
@@ -26676,7 +26680,8 @@
       42.6,
       23.15,
       26.9,
-      41.88
+      51.99,
+      35.47
     ],
     "CHF": [
       42.42,
@@ -32011,7 +32016,8 @@
       72.46,
       55.03,
       53.34,
-      50.36
+      65.44,
+      37.69
     ],
     "CAD": [
       66.52,
@@ -37346,7 +37352,8 @@
       79.38,
       84.9,
       68.62,
-      62.07
+      70.05,
+      50.37
     ],
     "AUD": [
       34.26,
@@ -42680,6 +42687,7 @@
       22.62,
       70.65,
       62.28,
+      100.0,
       100.0,
       100.0
     ],
@@ -48016,7 +48024,8 @@
       100.0,
       64.0,
       76.86,
-      49.42
+      58.28,
+      47.99
     ]
   },
   "signals": {
@@ -48024,135 +48033,135 @@
       "base": "EUR",
       "quote": "USD",
       "base_str": 0.0,
-      "quote_str": 79.7,
-      "diff": -79.7,
+      "quote_str": 50.3,
+      "diff": -50.3,
       "signal": "LONG",
-      "last_entry_date": "2026-12-31",
+      "last_entry_date": "2027-01-01",
       "last_entry_signal": "LONG",
       "signal_since": "2026-11-12"
+    },
+    "AUDUSD": {
+      "base": "AUD",
+      "quote": "USD",
+      "base_str": 100.0,
+      "quote_str": 50.3,
+      "diff": 49.7,
+      "signal": "SHORT",
+      "last_entry_date": "2027-01-01",
+      "last_entry_signal": "SHORT",
+      "signal_since": "2027-01-01"
     },
     "GBPUSD": {
       "base": "GBP",
       "quote": "USD",
-      "base_str": 22.5,
-      "quote_str": 79.7,
-      "diff": -57.2,
+      "base_str": 15.8,
+      "quote_str": 50.3,
+      "diff": -34.4,
       "signal": "LONG",
-      "last_entry_date": "2026-12-31",
+      "last_entry_date": "2027-01-01",
       "last_entry_signal": "LONG",
       "signal_since": "2026-11-12"
     },
     "USDJPY": {
       "base": "USD",
       "quote": "JPY",
-      "base_str": 79.7,
-      "quote_str": 41.9,
-      "diff": 37.8,
-      "signal": "SHORT",
+      "base_str": 50.3,
+      "quote_str": 35.5,
+      "diff": 14.8,
+      "signal": "NEUTRAL",
       "last_entry_date": "2026-12-31",
       "last_entry_signal": "SHORT",
-      "signal_since": "2026-12-29"
-    },
-    "NZDUSD": {
-      "base": "NZD",
-      "quote": "USD",
-      "base_str": 49.4,
-      "quote_str": 79.7,
-      "diff": -30.3,
-      "signal": "LONG",
-      "last_entry_date": "2026-12-31",
-      "last_entry_signal": "LONG",
-      "signal_since": "2026-12-31"
+      "signal_since": "2027-01-01"
     },
     "USDCHF": {
       "base": "USD",
       "quote": "CHF",
-      "base_str": 79.7,
-      "quote_str": 50.4,
-      "diff": 29.3,
-      "signal": "SHORT",
+      "base_str": 50.3,
+      "quote_str": 37.7,
+      "diff": 12.6,
+      "signal": "NEUTRAL",
       "last_entry_date": "2026-12-31",
       "last_entry_signal": "SHORT",
-      "signal_since": "2026-12-29"
+      "signal_since": "2027-01-01"
     },
-    "AUDUSD": {
-      "base": "AUD",
+    "NZDUSD": {
+      "base": "NZD",
       "quote": "USD",
-      "base_str": 100.0,
-      "quote_str": 79.7,
-      "diff": 20.3,
-      "signal": "SHORT",
+      "base_str": 48.0,
+      "quote_str": 50.3,
+      "diff": -2.3,
+      "signal": "NEUTRAL",
       "last_entry_date": "2026-12-31",
-      "last_entry_signal": "SHORT",
-      "signal_since": "2026-12-30"
+      "last_entry_signal": "LONG",
+      "signal_since": "2027-01-01"
     },
     "USDCAD": {
       "base": "USD",
       "quote": "CAD",
-      "base_str": 79.7,
-      "quote_str": 62.1,
-      "diff": 17.6,
-      "signal": "SHORT",
+      "base_str": 50.3,
+      "quote_str": 50.4,
+      "diff": -0.1,
+      "signal": "NEUTRAL",
       "last_entry_date": "2026-12-31",
       "last_entry_signal": "SHORT",
-      "signal_since": "2026-12-31"
+      "signal_since": "2027-01-01"
     }
   },
   "backtest": {
     "EURUSD": {
-      "return_pct": 61.06,
-      "buy_hold_pct": -17.71,
+      "return_pct": 60.54,
+      "buy_hold_pct": -17.98,
       "max_dd_pct": -27.67,
-      "sharpe": 0.27,
+      "sharpe": 0.26,
       "n_trades": 1271,
       "win_rate": 51.3
     },
     "GBPUSD": {
-      "return_pct": -0.13,
-      "buy_hold_pct": -32.47,
+      "return_pct": -0.45,
+      "buy_hold_pct": -32.68,
       "max_dd_pct": -25.33,
       "sharpe": 0.04,
       "n_trades": 1217,
       "win_rate": 50.4
     },
     "USDJPY": {
-      "return_pct": 32.51,
-      "buy_hold_pct": 45.05,
+      "return_pct": 32.61,
+      "buy_hold_pct": 44.94,
       "max_dd_pct": -34.94,
       "sharpe": 0.18,
-      "n_trades": 1269,
+      "n_trades": 1270,
       "win_rate": 50.0
     },
     "USDCHF": {
-      "return_pct": 30.35,
-      "buy_hold_pct": -28.14,
+      "return_pct": 29.82,
+      "buy_hold_pct": -27.85,
       "max_dd_pct": -26.07,
       "sharpe": 0.18,
-      "n_trades": 1231,
+      "n_trades": 1232,
       "win_rate": 50.2
     },
     "USDCAD": {
-      "return_pct": 25.26,
-      "buy_hold_pct": 31.25,
+      "return_pct": 24.91,
+      "buy_hold_pct": 31.59,
       "max_dd_pct": -25.75,
       "sharpe": 0.17,
-      "n_trades": 1230,
-      "win_rate": 50.3
+      "n_trades": 1231,
+      "win_rate": 50.2
     },
     "AUDUSD": {
-      "return_pct": 17.02,
-      "buy_hold_pct": -14.8,
+      "return_pct": 17.36,
+      "buy_hold_pct": -14.97,
       "max_dd_pct": -36.02,
       "sharpe": 0.12,
-      "n_trades": 1179,
+      "n_trades": 1181,
       "win_rate": 50.8
     },
     "NZDUSD": {
-      "return_pct": -39.68,
-      "buy_hold_pct": -16.46,
+      "return_pct": -40.0,
+      "buy_hold_pct": -16.83,
       "max_dd_pct": -49.9,
       "sharpe": -0.15,
-      "n_trades": 1111,
+      "n_trades": 1112,
       "win_rate": 49.8
     }
   }
